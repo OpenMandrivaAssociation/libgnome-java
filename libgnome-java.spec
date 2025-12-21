@@ -11,6 +11,7 @@ Source1:        http://fr2.rpmfind.net/linux/gnome.org/sources/libgnome-java/2.1
 Source2:        http://fr2.rpmfind.net/linux/gnome.org/sources/libgnome-java/2.12/libgnome-java-2.12.7.md5sum
 Source3:        http://fr2.rpmfind.net/linux/gnome.org/sources/libgnome-java/2.12/libgnome-java-2.12.7.news
 Source4:        java-gnome-macros.tar.bz2
+BuildRequires:	make
 BuildRequires:  docbook-utils
 BuildRequires:  docbook-dtd30-sgml
 BuildRequires:  java-devel >= 0:1.4.2
